@@ -1,0 +1,8 @@
+{
+  "name": "Remix Misi Petualangan Engklek",
+  "description": "Game edukasi interaktif berbasis permainan tradisional untuk mengenalkan budaya Indonesia kepada anak usia dini dengan cara menyenangkan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
